@@ -2,8 +2,8 @@ Use a practical Java backend scenario: analyzing application error logs and gene
 
 This will connect your GenAI learning with your existing Java experience.
 
-**Zero-shot prompting - 
-**My application is not behaving as expected,I want to identify rootcause
+**Zero-shot prompting**
+My application is not behaving as expected,I want to identify rootcause
 can you help me with analyzing application error logs and troubleshooting the error
 
 like this?
@@ -13,9 +13,9 @@ However, let's make your prompt slightly more useful.
 1. Your original prompt
 My application is not behaving as expected. I want to identify the root cause. Can you help me analyze application error logs and troubleshoot the error?
 
-**Zero-shot prompting**
+**Zero-shot prompting** 
 2. Improved zero-shot prompt
-My Java Spring Boot application is not behaving as expected.
+**My Java Spring Boot application is not behaving as expected.
 
 I want you to analyze the application error logs and help me
 identify the potential root cause.
@@ -29,7 +29,8 @@ Please:
 
 Here are the application logs:
 
-[Paste application logs here]
+[Paste application logs here]**
+
 3. Why is this still zero-shot?
 Because:
 - You provide an instruction.
